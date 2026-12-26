@@ -191,18 +191,3 @@ clipPlayer.onclose = () => {
   clip.removeAttribute('src')
   clip.load()
 }
-
-const facebookPlayer = select('#facebook-player')
-const reelFrame = facebookPlayer.querySelector('iframe')
-select('#teamily').onclick = () => {
-  const url = new URL('https://www.facebook.com/plugins/video.php')
-  url.search = new URLSearchParams({
-    href: facebookPlayer.querySelector('a').href,
-    show_text: 'false', autoplay: 'true', width: '360', height: '640'
-  })
-  facebookPlayer.showModal()
-  reelFrame.src = url.href
-}
-facebookPlayer.querySelector('.close').onclick = () => facebookPlayer.close()
-facebookPlayer.onclick = event => { if (event.target === facebookPlayer) facebookPlayer.close() }
-facebookPlayer.onclose = () => reelFrame.removeAttribute('src')

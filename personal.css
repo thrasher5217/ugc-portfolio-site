@@ -111,6 +111,3 @@ dialog img:is([src*="/coach-"],[src*="/ugc-"],[src$="clank-more.png"],[src$="cla
   .video-grid span{font-size:clamp(11px,3.15vw,14px);padding:28px 4px 8px;overflow-wrap:anywhere}
   .video-grid button::before{width:21px;height:21px;font-size:10px;top:5px;left:5px}
 }
-#facebook-player{width:min(90vw,405px,43dvh);text-align:center}
-#facebook-player iframe{display:block;width:100%;aspect-ratio:9/16;border:0;border-radius:6px;background:#111}
-#facebook-player a{display:inline-block;padding:10px;font:14px Arial;color:white}
