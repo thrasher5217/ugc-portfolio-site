@@ -46,6 +46,8 @@ const extras = {
   bike: ['kawasaki.jpg', 'A green Kawasaki motorcycle'],
   acura: ['acura.jpg', 'A Loyola Chicago decal on an Acura TL'],
   closing: ['closing.png', 'Cove Realty closing announcement for a Lake Zurich home'],
+  fbaYear: ['fba-year.jpg', 'Amazon FBA product sales of $183.6K year to date'],
+  fbaMonth: ['fba-month.jpg', 'Amazon FBA product sales of $29.24K in 30 days, up 14% from the previous 30 days'],
   saltines: ['saltines.jpg', 'A trunk packed with cases of saltines']
 }
 for (const [id,[file,alt]] of Object.entries(extras)) {
@@ -77,7 +79,8 @@ const chapters = [
   ['cars','bmw','jeep','bike','acura'],
   ['insurance'],
   ['closing'],
-  ['fba','room','saltines','driveway','fbaYear','fbaMonth'],
+  ['fba','room','saltines','driveway'],
+  ['fbaYear','fbaMonth'],
   ['grad'],
   ['phones'],
   ['ebay']
@@ -148,11 +151,12 @@ all('[data-photo]').forEach(button => {
   button.onpointerenter = event => {
     if (event.pointerType !== 'mouse') return
     const rect = button.getBoundingClientRect()
-    const keys = {prof:['classroom','prof'],live35:['live35','live49'],coast:['city','coast'],reel:['clankIG','reel'],plate:['mustang','plate'],cars:['cars','bmw'],fba:['fba','room']}[key] || [key]
+    const keys = {prof:['classroom','prof'],live35:['live35','live49'],coast:['city','coast'],reel:['clankIG','reel'],plate:['mustang','plate'],cars:['cars','bmw'],fbaYear:chapter}[key] || [key]
     peek.replaceChildren(...keys.map(id => Object.assign(new Image(), photos.get(id))))
-    peek.style.left = Math.max(8,Math.min(innerWidth-240,rect.left+rect.width/2-115))+'px'
-    peek.style.top = (rect.top > 210 ? rect.top-197 : rect.bottom+20)+'px'
     peek.hidden = false
+    const width = peek.offsetWidth
+    peek.style.left = Math.max(8,Math.min(innerWidth-width-8,rect.left+rect.width/2-width/2))+'px'
+    peek.style.top = (rect.top > 210 ? rect.top-197 : rect.bottom+20)+'px'
   }
   button.onpointerleave = () => peek.hidden = true
 })
