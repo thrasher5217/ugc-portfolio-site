@@ -61,6 +61,7 @@ const highlights = {
   leaderboard: ['discord-leaderboard.png', 'GOOD Marketing · 9.5M views across 40 posts in 14 days'],
   account: ['higgsfield-ig-profile.jpg', 'Higgsfield · Instagram account · 7.3M views in 30 days'],
   clank: ['clank-dashboard.jpg', 'Clank World · 1.2M views at the time of this dashboard snapshot'],
+  grid: ['highlights/portfolio-grid.png', 'Selected creator projects'],
   airlearn: ['highlights/AirLearn.jpg', 'AirLearn · Video still · 6M+ views per portfolio'],
   regen: ['highlights/Cluely-Regen.jpg', 'Cluely (Regen) · Video still · 2M+ views per portfolio'],
   bolt: ['highlights/Bolt.new.jpg', 'Bolt.new · Video still · 1M+ campaign views per portfolio'],
@@ -71,6 +72,7 @@ photos.set('live49', {src:'assets/IMG_0210.PNG', alt:'TikTok Shop revenue of $3,
 const chapters = [
   ['live35','live49'],
   Object.keys(highlights),
+  ['prof','classroom','lectern','profStats','payout'],
   ['million','potential','trial','shoutout'],
   ['coast','call','city'],
   ['dollar','cash','sockets','job','mustang','plate'],
@@ -82,7 +84,10 @@ const chapters = [
   ['phones'],
   ['ebay']
 ]
+photos.set('payout', {src:'assets/discord-10k-payout.png', alt:'Higgsfield payout announcement for Ty’s video'})
 const captions = {
+  prof:'Higgsfield · The professor', classroom:'From the lecture hall', lectern:'Back at the lectern',
+  profStats:'Instagram · 6,344,719 views', payout:'Higgsfield · $10,050 for one video',
   live35:'MagCubic · $3,398.74 in sales · 35K viewers',
   live49:'MagCubic · $3,307.55 in sales · 49K viewers',
   cash:'New phone who dis', coast:'Thx UGC', call:'Taking a call', city:'The view from the balcony',
@@ -105,6 +110,7 @@ for (const [id, [file, caption]] of Object.entries(highlights)) {
   photos.set(id, {src:'assets/'+file, alt:caption})
   captions[id] = caption
 }
+photos.set('profStats', photos.get('reel'))
 const viewer = select('dialog[aria-label="Photo viewer"]')
 const jetViewer = select('#jet-video')
 const jetVideo = jetViewer.querySelector('video')
@@ -143,7 +149,7 @@ all('[data-photo]').forEach(button => {
   button.onpointerenter = event => {
     if (event.pointerType !== 'mouse') return
     const rect = button.getBoundingClientRect()
-    const keys = {live35:['live35','live49'],coast:['city','coast'],reel:['clankIG','reel'],plate:['mustang','plate'],cars:['cars','bmw'],fba:['fba','room']}[key] || [key]
+    const keys = {prof:['classroom','prof'],live35:['live35','live49'],coast:['city','coast'],reel:['clankIG','reel'],plate:['mustang','plate'],cars:['cars','bmw'],fba:['fba','room']}[key] || [key]
     peek.replaceChildren(...keys.map(id => Object.assign(new Image(), photos.get(id))))
     peek.style.left = Math.max(8,Math.min(innerWidth-240,rect.left+rect.width/2-115))+'px'
     peek.style.top = (rect.top > 210 ? rect.top-197 : rect.bottom+20)+'px'

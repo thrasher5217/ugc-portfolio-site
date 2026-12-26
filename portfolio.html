@@ -1055,6 +1055,10 @@
       margin: 0 auto;
     }
   }
+  #professor { scroll-margin-top: 90px }
+  .professor-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:12px 0 24px }
+  .professor-strip button { border:0; padding:0; background:none; cursor:zoom-in }
+  .professor-strip img { width:100%; display:block; border-radius:8px }
 </style>
 </head>
 <body><a href="index.html" style="position:fixed;bottom:18px;left:18px;z-index:100;background:#fff;color:#111;padding:9px 15px;border-radius:25px;font:14px Arial">← Personal site</a>
@@ -1204,13 +1208,13 @@
     <div class="higgs-layout">
 
       <!-- Video Column -->
-      <div class="higgs-video-col">
+      <div class="higgs-video-col" id="professor">
         <div class="higgs-video-frame">
           <div class="video-floating-badge">6.3M Views</div>
           <video src="assets/higgsfield-6.3m-viral.mp4" autoplay loop muted playsinline controls></video>
         </div>
         <div class="higgs-notice-box">
-          <strong>⚠️ Cease &amp; Desist Note:</strong> This video hit <strong>6.3M+ views</strong> and was removed from live platform feeds due to a third-party C&amp;D. Preserved here as the original raw master.
+          Two days later, the video came down after a cease-and-desist. :(
         </div>
       </div>
 
@@ -1218,7 +1222,7 @@
       <div class="higgs-details-col">
         <h3>Higgsfield AI: <span class="italic">8.5M Views</span></h3>
         <p>
-          Generated 8.5 million views within the first 3 weeks of posting, with a single video record of 6.3M views and a $10,050 payout.
+          I was the first person on Higgsfield to go viral with those infamous professor-style videos. One video earned me $10,050 and reached 6.3 million views. My first three weeks on the campaign brought in 8.5 million views.
         </p>
 
         <div class="metrics-grid-4">
@@ -1240,6 +1244,13 @@
           </div>
         </div>
 
+        <h4>Close-ups from the professor video</h4>
+        <div class="professor-strip">
+          <button data-img="assets/highlights/professor-4.5.jpg" data-caption="Higgsfield · The lecture hall"><img loading="lazy" src="assets/highlights/professor-4.5.jpg" alt="The lecture hall"></button>
+          <button data-img="assets/highlights/professor-7.5.jpg" data-caption="Higgsfield · The professor"><img loading="lazy" src="assets/highlights/professor-7.5.jpg" alt="The professor"></button>
+          <button data-img="assets/highlights/professor-35.jpg" data-caption="Higgsfield · At the lectern"><img loading="lazy" src="assets/highlights/professor-35.jpg" alt="At the lectern"></button>
+        </div>
+        <h4>Views and payout</h4>
         <div class="higgs-proof-grid">
 
           <div class="proof-item" data-img="assets/discord-10k-payout.png" data-caption="Discord Announcement: $10,050 Payout for 5M+ post hit by Ty McGuire">

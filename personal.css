@@ -95,3 +95,10 @@ dialog img:is([src*="/coach-"],[src*="/ugc-"],[src$="clank-more.png"],[src$="cla
 .launchpoint-reel{container-type:inline-size;max-width:380px;margin-inline:auto}
 .launchpoint-reel iframe{display:block;width:100%;height:calc(56.25cqw + 210px);border:0;border-radius:12px;background:#fff}
 .peek img[src*="IMG_02"]{width:118px;height:155px;object-position:center 79%}
+#story h3{font:normal clamp(24px,4vw,29px)/1.18 Georgia;letter-spacing:-.035em;margin:44px 0 16px}
+.professor-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.professor-strip img,.portfolio-preview img{display:block;width:100%;border-radius:5px}
+.professor-strip button,.portfolio-preview button{cursor:zoom-in}
+.portfolio-preview,.portfolio-link{grid-column:1/-1}
+.portfolio-preview button{display:block;width:min(100%,360px);margin:auto}
+.portfolio-link{text-align:center;font-size:14px;margin:-6px 0 16px}
