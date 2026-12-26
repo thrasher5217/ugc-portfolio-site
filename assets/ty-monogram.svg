@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Ty McGuire">
+  <rect width="256" height="256" rx="48" fill="#90391f"/>
+  <g fill="#fff6e5" transform="translate(128 128) skewX(-10) translate(-128 -128)">
+    <path d="M38 39H218V73H209Q206 62 187 62H145V122L128 149L111 122V62H69Q50 62 47 73H38Z"/>
+    <path d="M38 80H73L128 168L183 80H218V88Q204 89 204 101V193Q204 205 218 206V215H157V206Q172 205 172 193V137L124 216H118L66 133V189Q66 204 83 206V215H36V206Q49 204 49 189V101Q49 90 38 88Z"/>
+  </g>
+</svg>
