@@ -8,7 +8,7 @@ function showPage() {
     if (link.hash === active) link.setAttribute('aria-current','page')
     else link.removeAttribute('aria-current')
   })
-  if (hash === '#story') select('#story').scrollIntoView()
+  if (hash === '#story' || hash === '#videos') select(hash).scrollIntoView()
   else window.scrollTo(0,0)
 }
 window.addEventListener('hashchange',showPage)
@@ -61,10 +61,8 @@ const highlights = {
   leaderboard: ['discord-leaderboard.png', 'GOOD Marketing · 9.5M views across 40 posts in 14 days'],
   account: ['higgsfield-ig-profile.jpg', 'Higgsfield · Instagram account · 7.3M views in 30 days'],
   clank: ['clank-dashboard.jpg', 'Clank World · 1.2M views at the time of this dashboard snapshot'],
-  grid: ['highlights/portfolio-grid.png', 'Selected creator projects'],
   airlearn: ['highlights/AirLearn.jpg', 'AirLearn · Video still · 6M+ views per portfolio'],
   regen: ['highlights/Cluely-Regen.jpg', 'Cluely (Regen) · Video still · 2M+ views per portfolio'],
-  bolt: ['highlights/Bolt.new.jpg', 'Bolt.new · Video still · 1M+ campaign views per portfolio'],
   areum: ['highlights/cluely-areum.jpg', 'Cluely (Areum) · Video still · 1M+ campaign views per portfolio']
 }
 photos.set('live35', {src:'assets/IMG_0208.PNG', alt:'TikTok Shop revenue of $3,398.74 during a 4 hour 56 minute livestream with 35K viewers'})
