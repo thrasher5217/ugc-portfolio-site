@@ -94,3 +94,4 @@ dialog img:is([src*="/coach-"],[src*="/ugc-"],[src$="clank-more.png"],[src$="cla
 #jet-video video{display:block;width:100%;aspect-ratio:9/16;border-radius:6px;background:black}
 .launchpoint-reel{container-type:inline-size;max-width:380px;margin-inline:auto}
 .launchpoint-reel iframe{display:block;width:100%;height:calc(56.25cqw + 210px);border:0;border-radius:12px;background:#fff}
+.peek img[src*="IMG_02"]{width:118px;height:155px;object-position:center 79%}
