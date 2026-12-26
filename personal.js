@@ -86,7 +86,7 @@ const chapters = [
 ]
 photos.set('payout', {src:'assets/discord-10k-payout.png', alt:'Higgsfield payout announcement for Ty’s video'})
 const captions = {
-  prof:'Higgsfield · The professor', classroom:'From the lecture hall', lectern:'Back at the lectern',
+  prof:'Higgsfield · 8M views across platforms', classroom:'From the lecture hall', lectern:'Back at the lectern',
   profStats:'Instagram · 6,344,719 views', payout:'Higgsfield · $10,050 for one video',
   live35:'MagCubic · $3,398.74 in sales · 35K viewers',
   live49:'MagCubic · $3,307.55 in sales · 49K viewers',
