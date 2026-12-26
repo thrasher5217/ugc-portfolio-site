@@ -77,7 +77,7 @@ const chapters = [
   ['cars','bmw','jeep','bike','acura'],
   ['insurance'],
   ['closing'],
-  ['fba','room','saltines','driveway'],
+  ['fba','room','saltines','driveway','fbaYear','fbaMonth'],
   ['grad'],
   ['phones'],
   ['ebay']
@@ -102,6 +102,7 @@ const captions = {
   plate:'PZZA MNY', cars:'The Jaguar', bmw:'The BMW', jeep:'The Christmas Jeep',
   bike:'The Kawasaki', acura:'Loyola University Chicago, rear window edition.',
   closing:'Lake Zurich · Closed June 7, 2024', fba:'Packing day', room:'The dining room',
+  fbaYear:'$183.6K in sales year to date', fbaMonth:'$29.24K in sales over 30 days',
   saltines:'A trunk full of saltines', driveway:'Ready to ship'
 }
 for (const [id, [file, caption]] of Object.entries(highlights)) {

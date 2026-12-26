@@ -67,6 +67,8 @@ figure{margin:32px 0}
 .inventory{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .inventory button{overflow:hidden;border-radius:3px}
 .inventory img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .25s}
+.fba-sales{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fba-sales img{aspect-ratio:auto 1206/1146;height:auto}
 .inventory button:is(:hover,:focus-visible) img{transform:scale(1.06)}
 figcaption{font:italic 15px Georgia;color:#706f67;text-align:center;margin-top:12px}
 .controls span{flex:1}
