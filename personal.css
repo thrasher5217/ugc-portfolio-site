@@ -17,10 +17,10 @@ h1{font-size:clamp(48px,8vw,64px)}
 h2{font-size:clamp(27px,4.6vw,34px);margin-bottom:24px}
 p{margin:0 0 1.1em}
 .intro{margin:15px 0 0;color:#58574f;font-size:21px;line-height:1.45;max-width:530px}
-main a,:is(article,.intro) button:not(:has(img)){color:#974022;text-decoration:underline;text-decoration-color:#bc8f79;text-underline-offset:4px;text-decoration-thickness:1px}
-:is(article,.intro) button:not(:has(img)){display:inline;text-decoration-style:dashed}
-:is(article,.intro) button:not(:has(img)):after{content:'⁺';font-size:.8em;vertical-align:top;margin-left:2px}
-main a:hover,:is(article,.intro) button:not(:has(img)):hover{text-decoration-color:currentColor}
+main a,:is(article,.intro) button[data-photo]:not(:has(img)){color:#974022;text-decoration:underline;text-decoration-color:#bc8f79;text-underline-offset:4px;text-decoration-thickness:1px}
+:is(article,.intro) button[data-photo]:not(:has(img)){display:inline;text-decoration-style:dashed}
+:is(article,.intro) button[data-photo]:not(:has(img)):after{content:'⁺';font-size:.8em;vertical-align:top;margin-left:2px}
+main a:hover,:is(article,.intro) button[data-photo]:not(:has(img)):hover{text-decoration-color:currentColor}
 .prints{display:flex;align-items:center;justify-content:center;margin:54px 0 60px}
 .prints button,.peek img{background:white;border:5px solid white;box-shadow:0 1px 3px #34271029,0 6px 15px #34271021;border-radius:3px;transform:rotate(var(--r));transition:transform .25s}
 .prints button{width:26%;aspect-ratio: .92;position:relative}
@@ -90,15 +90,29 @@ dialog img:is([src*="/coach-"],[src*="/ugc-"],[src$="clank-more.png"],[src$="cla
 .peek img[src*="/coach-"]{width:230px;height:auto;aspect-ratio:var(--ratio);left:0;top:50%;transform:translateY(-50%);border:0}
 
 .intro button{white-space:nowrap}
-#jet-video{width:min(88vw,405px,44dvh)}
-#jet-video video{display:block;width:100%;aspect-ratio:9/16;border-radius:6px;background:black}
+:is(#jet-video,#clip-player){width:min(88vw,405px,44dvh)}
+:is(#jet-video,#clip-player) video{display:block;width:100%;aspect-ratio:9/16;border-radius:6px;background:black}
 .launchpoint-reel{container-type:inline-size;max-width:380px;margin-inline:auto}
 .launchpoint-reel iframe{display:block;width:100%;height:calc(56.25cqw + 210px);border:0;border-radius:12px;background:#fff}
 .peek img[src*="IMG_02"]{width:118px;height:155px;object-position:center 79%}
 #story h3{font:normal clamp(24px,4vw,29px)/1.18 Georgia;letter-spacing:-.035em;margin:44px 0 16px}
 .professor-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.professor-strip img{aspect-ratio:1}
 .professor-strip img,.portfolio-preview img{display:block;width:100%;border-radius:5px}
 .professor-strip button,.portfolio-preview button{cursor:zoom-in}
 .portfolio-preview,.portfolio-link{grid-column:1/-1}
 .portfolio-preview button{display:block;width:min(100%,360px);margin:auto}
 .portfolio-link{text-align:center;font-size:14px;margin:-6px 0 16px}
+/* Align the nine play targets with the supplied contact sheet. */
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);margin:24px auto 0;max-width:480px}
+.video-grid img{grid-area:1/1/4/4;width:100%;height:auto;border-radius:7px}
+.video-grid button{z-index:1;display:grid;place-items:center;margin:3%;border-radius:5px}
+.video-grid button:nth-of-type(-n+3){grid-row:1}
+.video-grid button:nth-of-type(n+4):nth-of-type(-n+6){grid-row:2}
+.video-grid button:nth-of-type(n+7){grid-row:3}
+.video-grid button:nth-of-type(3n+1){grid-column:1}
+.video-grid button:nth-of-type(3n+2){grid-column:2}
+.video-grid button:nth-of-type(3n){grid-column:3}
+.video-grid button::before{content:'▶';display:grid;place-items:center;background:#0009;color:white;width:36px;height:36px;border-radius:50%;font:15px Arial;opacity:0}
+.video-grid button:is(:hover,:focus-visible)::before{opacity:1}
+.video-caption{grid-column:1/-1}

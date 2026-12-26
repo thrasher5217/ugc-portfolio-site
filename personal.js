@@ -175,3 +175,21 @@ viewer.ontouchend = e => {
     displayPhoto(current + (dx < 0 ? 1 : -1))
   }
 }
+
+const clipPlayer = select('#clip-player')
+const clip = clipPlayer.querySelector('video')
+for (const tile of all('[data-clip]')) {
+  tile.setAttribute('aria-haspopup','dialog')
+  tile.onclick = () => {
+    clipPlayer.setAttribute('aria-label',tile.getAttribute('aria-label'))
+    clip.src = 'assets/' + tile.dataset.clip
+    clipPlayer.showModal()
+    clip.play().catch(() => { /* Native playback controls remain available. */ })
+  }
+}
+clipPlayer.querySelector('.close').onclick = () => clipPlayer.close()
+clipPlayer.onclick = event => { if (event.target === clipPlayer) clipPlayer.close() }
+clipPlayer.onclose = () => {
+  clip.removeAttribute('src')
+  clip.load()
+}

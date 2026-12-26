@@ -55,7 +55,7 @@
     <p>This was also when I first started dabbling in AI automation and AI video editing. I ran AI shop pages and had <button data-photo="phones">a lot of phones</button> going at once.</p>
     <p>I was running a pretty large <button data-photo="ebay">eBay operation</button> at the same time.</p>
     <h3>My cousin was right</h3>
-    <p>My cousin, who’s five years younger than me, told me I should try UGC. I was pretty skeptical. Giving it a shot was the <button data-photo="coast">best decision I’ve ever made.</button></p>
+    <p>My cousin, who’s five years younger than me, told me I should try UGC. I’d never heard of it before. Giving it a shot was the <button data-photo="coast">best decision I’ve ever made.</button></p>
     <p>If you remember those infamous professor videos, I was the first person on Higgsfield to go viral doing them. I made $10,050 off one video. It did <button data-photo="prof">8 million views</button> across platforms and got taken down two days later because of a cease-and-desist :(</p>
     <figure>
       <div class="professor-strip">
@@ -66,6 +66,19 @@
       <figcaption><a href="portfolio.html#professor">Watch the clip ↗</a></figcaption>
     </figure>
     <p>All in, <a href="portfolio.html">my videos</a> have been watched over <button data-photo="reel" aria-label="40 million times — view selected video and campaign highlights">40 million times</button>.</p>
+    <figure class="video-grid" role="group" aria-label="Play my videos">
+      <img loading="lazy" src="assets/highlights/portfolio-grid.png" width="680" height="1182" alt="">
+      <button data-clip="highlights/AirLearn-web.mp4" aria-label="Play AirLearn"></button>
+      <button data-clip="Cluely-Regen.mp4" aria-label="Play Cluely (Regen)"></button>
+      <button data-clip="highlights/Bolt.new-web.mp4" aria-label="Play Bolt.new"></button>
+      <button data-clip="cluely-areum.mp4" aria-label="Play Cluely (Areum)"></button>
+      <button data-clip="vugola.mp4" aria-label="Play Vugola"></button>
+      <button data-clip="Happenstance.mp4" aria-label="Play Happenstance"></button>
+      <button data-clip="Content Rewards.mp4" aria-label="Play Content Rewards"></button>
+      <button data-clip="Polifly.io.mp4" aria-label="Play Polifly.io"></button>
+      <button data-clip="Tesana.ai.MP4" aria-label="Play Tesana.ai"></button>
+      <figcaption class="video-caption">Tap a video to play it · <a href="portfolio.html#work">Full portfolio ↗</a></figcaption>
+    </figure>
     <h3>Rendr Studios</h3>
     <p>I also co-founded <a href="https://rendr-studios.com/">Rendr Studios</a>. We worked with creators to make videos for apps, a lot like the ones I’d been making myself.</p>
     <h3>Coaching at GOOD Marketing</h3>
@@ -111,6 +124,10 @@
 <dialog aria-label="Photo viewer"><button class="close" aria-label="Close">×</button>
   <img alt="">
   <div class="controls"><button aria-label="Previous photo">←</button><span aria-live="polite"></span><button aria-label="Next photo">→</button></div>
+</dialog>
+<dialog id="clip-player" aria-label="Creator video">
+  <button class="close" aria-label="Close video">×</button>
+  <video controls playsinline></video>
 </dialog>
 <dialog id="jet-video" aria-label="Inside a private jet">
   <button class="close" aria-label="Close video">×</button>
